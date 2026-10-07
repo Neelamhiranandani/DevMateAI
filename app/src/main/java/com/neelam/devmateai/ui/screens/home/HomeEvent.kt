@@ -3,5 +3,5 @@ package com.neelam.devmateai.ui.screens.home
 
 sealed interface HomeEvent {
 
-    object AskAi : HomeEvent
+    data class AskAi(val question: String) : HomeEvent
 }
