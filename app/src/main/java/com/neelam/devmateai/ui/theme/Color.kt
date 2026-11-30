@@ -25,3 +25,16 @@ val GetStartedPurple = Color(0xFF5930D5)
 val GetStartedViolet = Color(0xFF8755F5)
 val GetStartedText = Color(0xFF21134F)
 val GetStartedSubText = Color(0xFF554B91)
+
+
+
+// Home Screen Colors
+val HomeBackgroundTop = Color(0xFF17102F)
+val HomeBackgroundCenter = Color(0xFF100B27)
+val HomeBackgroundBottom = Color(0xFF0D0920)
+
+val HomePurple = Color(0xFF8B5CF6)
+val HomeLightPurple = Color(0xFFB9A5F8)
+
+val HomeCard = Color(0xFF292044)
+val HomeWhite = Color(0xFFF8F6FF)

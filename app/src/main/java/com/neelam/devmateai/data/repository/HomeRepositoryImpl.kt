@@ -28,7 +28,7 @@ class HomeRepositoryImpl : HomeRepository {
         return try {
 
             val response = RetrofitInstance.api.askSomething(
-                "gemini-3.5-flash",
+                "gemini-3.5-flash-lite",
                 BuildConfig.GEMINI_API_KEY,
                 request
             )
